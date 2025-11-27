@@ -1,0 +1,16 @@
+{
+  "name": "sqe_assignment4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+     "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "frisby": "^2.2.0",
+    "jest": "^30.2.0"
+  }
+}
